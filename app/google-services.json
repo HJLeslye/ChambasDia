@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "871844346648",
+    "firebase_url": "https://chambas-del-dia-default-rtdb.firebaseio.com",
+    "project_id": "chambas-del-dia",
+    "storage_bucket": "chambas-del-dia.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871844346648:android:efc20f5f5871de93d27c6d",
+        "android_client_info": {
+          "package_name": "com.example.chambasdeldia"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "871844346648-kgcpmgseeg3rof6vspn5tqugaof3fb6d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBn-nIQRZ0kHZYPhjqm8noB32C67wb4ZFU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "871844346648-kgcpmgseeg3rof6vspn5tqugaof3fb6d.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
